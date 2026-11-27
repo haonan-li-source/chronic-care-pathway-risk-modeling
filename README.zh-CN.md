@@ -6,8 +6,8 @@
 
 ## 项目荣誉
 
-- 2026 ASA DataFest **Best Insight Award**
-- 第十二届全国大学生统计建模大赛 **北京赛区二等奖**
+- 2026 Spring ASA DataFest **Best Insight Award**；Team 07V 成员为 Duli Lei、Haoyang Liu、Haonan Li、Jiawei Guo 和 Chaoran Chen。[英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
+- 2026 年（第十二届）全国大学生统计建模大赛 **北京赛区本科生组二等奖**；获奖成员为李昊男、陈超燃和郭家炜，指导教师为阮敬。[中文原始证书与英文翻译页](reports/beijing-division-second-prize-certificate-bilingual.pdf)
 
 ## 第一阶段：诊疗路径分群
 
@@ -42,8 +42,9 @@
 
 - [DataFest 一页报告](reports/datafest-team07v-paper.pdf)
 - [DataFest 演示](reports/datafest-team07v-slides.pdf)
-- [北京赛区二等奖证书](reports/beijing-division-second-prize-certificate.pdf)
-- [统计建模大赛论文](reports/statistical-modeling-competition-paper.docx)
+- [DataFest Best Insight Award 英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
+- [北京赛区本科生组二等奖证书（中文原件 + 英文翻译页）](reports/beijing-division-second-prize-certificate-bilingual.pdf)
+- [统计建模大赛中文参赛论文](reports/statistical-modeling-competition-paper-zh-CN.docx)
 
 竞赛医疗数据不在仓库中分发。当前公开材料记录了研究设计、结果和获奖情况，但不包含完整训练流水线。
 

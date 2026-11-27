@@ -6,8 +6,12 @@ This team project developed in two stages on the same de-identified longitudinal
 
 ## Recognition
 
-- **Best Insight Award**, 2026 ASA DataFest.
-- **Beijing Division Second Prize**, 12th National College Student Statistical Modeling Competition.
+| Competition | Recognition | Award recipients | Evidence |
+|---|---|---|---|
+| Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | Team 07V: Duli Lei, Haoyang Liu, Haonan Li, Jiawei Guo, and Chaoran Chen | [Award certificate](reports/datafest-best-insight-award-certificate.pdf) |
+| 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | Haonan Li, Chaoran Chen, and Jiawei Guo; faculty adviser: Jing Ruan | [Original Chinese certificate and English translation](reports/beijing-division-second-prize-certificate-bilingual.pdf) |
+
+The Beijing Division award file presents the unchanged official Chinese certificate first, followed by a clearly marked unofficial English translation for international reviewers.
 
 ## Stage 1: finding a high-risk care pattern
 
@@ -42,8 +46,11 @@ The final workflow used LightGBM with temporal validation, incremental feature b
 
 - [DataFest one-page paper](reports/datafest-team07v-paper.pdf)
 - [DataFest presentation](reports/datafest-team07v-slides.pdf)
-- [Beijing Division Second Prize certificate](reports/beijing-division-second-prize-certificate.pdf)
-- [Statistical modeling competition paper](reports/statistical-modeling-competition-paper.docx)
+- [DataFest Best Insight Award certificate](reports/datafest-best-insight-award-certificate.pdf)
+- [Beijing Division Second Prize certificate - original Chinese certificate followed by an English translation](reports/beijing-division-second-prize-certificate-bilingual.pdf)
+- [Statistical modeling competition paper - Chinese-language submission](reports/statistical-modeling-competition-paper-zh-CN.docx)
+
+The statistical modeling paper is the original Chinese-language competition submission. The English sections in this README summarize its study design, sample, evaluation measures, principal results, and limitations.
 
 The competition data are not redistributed. The current public package documents the research through the submitted reports, presentation, award record, and metric definitions; it does not include the end-to-end training pipeline.
 
