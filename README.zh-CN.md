@@ -6,8 +6,10 @@
 
 ## 项目荣誉
 
-- 2026 Spring ASA DataFest **Best Insight Award**；Team 07V 成员为 Duli Lei、Haoyang Liu、Haonan Li、Jiawei Guo 和 Chaoran Chen。[英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
-- 2026 年（第十二届）全国大学生统计建模大赛 **北京赛区本科生组二等奖**；获奖成员为李昊男、陈超燃和郭家炜，指导教师为阮敬。[中文原始证书与英文翻译页](reports/beijing-division-second-prize-certificate-bilingual.pdf)
+- 2026 Spring ASA DataFest **Best Insight Award**。[英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
+- 2026 年（第十二届）全国大学生统计建模大赛 **北京赛区本科生组二等奖**。[官方中文原始证书](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
+
+上述成果均为团队项目；参赛论文和官方证书保留原始团队署名，README 不重复展开全部成员名单。
 
 ## 第一阶段：诊疗路径分群
 
@@ -43,10 +45,15 @@
 - [DataFest 一页报告](reports/datafest-team07v-paper.pdf)
 - [DataFest 演示](reports/datafest-team07v-slides.pdf)
 - [DataFest Best Insight Award 英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
-- [北京赛区本科生组二等奖证书（中文原件 + 英文翻译页）](reports/beijing-division-second-prize-certificate-bilingual.pdf)
+- [北京赛区本科生组二等奖证书（官方中文原件）](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
 - [统计建模大赛中文参赛论文](reports/statistical-modeling-competition-paper-zh-CN.docx)
+- [竞赛数据表结构与公开边界](data/schema.md)
 
 竞赛医疗数据不在仓库中分发。当前公开材料记录了研究设计、结果和获奖情况，但不包含完整训练流水线。
+
+## 结论与决策意义
+
+研究表明，慢病诊疗中的长期空档并不只是“没有记录的时间”：在本样本中，它识别出一小类中断后更容易以急诊或住院形式回流的患者。进一步的预测模型将 33.7% 的后续急性事件集中在最高风险十分位，并在校准上优于事件率基线。该结果适合用于主动触达和差异化随访的优先级排序，而不能替代临床判断；实际应用仍需外部验证。
 
 ## 个人职责
 
