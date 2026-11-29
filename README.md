@@ -13,6 +13,10 @@ This team project developed in two stages on the same de-identified longitudinal
 
 The Beijing Division certificate is preserved as the official Chinese original. The English table above supplies the competition name, year, and award level for international reviewers without adding a duplicate translated certificate. The submitted papers and certificates preserve the original team attribution.
 
+![Data preparation, sequence encoding, and four care-pathway clusters from the original DataFest analysis](figures/care-pathway-clustering-summary.png)
+
+*The original DataFest phase encoded silence as a measurable pathway event and identified an acute unstable subgroup. The second-stage study expanded the data integration and added prospective prediction, temporal validation, subgroup checks, and calibration.*
+
 ## Stage 1: finding a high-risk care pattern
 
 We represented encounters as routine, specialist, and acute-care sequences and treated a gap longer than 90 days as a meaningful interruption signal. K-means and PCA separated four pathway patterns. The acutely unstable group represented 4.7% of patients, and 59.2% of its post-interruption return visits involved emergency or inpatient care.
