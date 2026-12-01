@@ -46,6 +46,8 @@ The final workflow used LightGBM with temporal validation, incremental feature b
 | Calibrated Brier score | 0.054 |
 | Event-rate Brier baseline | 0.058 |
 
+The model's **PR-AUC of 0.187 was approximately 3.1 times the 0.061 prevalence baseline**, while the highest-risk decile captured 33.7% of later acute events.
+
 ## Project materials
 
 - [DataFest one-page paper](reports/datafest-team07v-paper.pdf)
