@@ -53,9 +53,9 @@
 - [DataFest Best Insight Award 英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
 - [北京赛区本科生组二等奖证书（官方中文原件）](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
 - [统计建模大赛中文参赛论文](reports/statistical-modeling-competition-paper-zh-CN.docx)
-- [竞赛数据表结构与公开边界](data/schema.md)
+- [竞赛数据概述与表结构](data/README.md)
 
-竞赛医疗数据不在仓库中分发。当前公开材料记录了研究设计、结果和获奖情况，但不包含完整训练流水线。
+仓库提供参赛论文、演示文稿、获奖证明、指标定义、汇总结果，以及七张竞赛数据表的结构化概述。
 
 ## 结论与决策意义
 
