@@ -9,7 +9,7 @@
 - 2026 Spring ASA DataFest **Best Insight Award**。[英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
 - 2026 年（第十二届）全国大学生统计建模大赛 **北京赛区本科生组二等奖**。[官方中文原始证书](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
 
-上述成果均为团队项目；参赛论文和官方证书保留原始团队署名，README 不重复展开全部成员名单。
+上述成果均为团队项目；参赛论文和官方证书保留完整的官方团队署名。
 
 ![DataFest 初始研究阶段的数据处理、序列编码与四类诊疗路径](figures/care-pathway-clustering-summary.png)
 

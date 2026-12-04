@@ -11,7 +11,7 @@ This team project developed in two stages on the same de-identified longitudinal
 | Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | [Award certificate](reports/datafest-best-insight-award-certificate.pdf) |
 | 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | [Official certificate issued in Chinese](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf) |
 
-The Beijing Division certificate is preserved as the official Chinese original. The English table above supplies the competition name, year, and award level for international reviewers without adding a duplicate translated certificate. The submitted papers and certificates preserve the original team attribution.
+The Beijing Division certificate is provided in its official Chinese form. For international review, the English table above identifies the competition, year, and award level. The submitted papers and certificates retain the official team attribution.
 
 ![Data preparation, sequence encoding, and four care-pathway clusters from the original DataFest analysis](figures/care-pathway-clustering-summary.png)
 
