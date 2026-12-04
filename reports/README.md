@@ -9,4 +9,4 @@
 
 - [DataFest one-page paper](datafest-team07v-paper.pdf) - English.
 - [DataFest presentation](datafest-team07v-slides.pdf) - English.
-- [Statistical modeling competition paper](statistical-modeling-competition-paper-zh-CN.docx) - original Chinese-language submission; the root [English README](../README.md) provides a detailed summary of the design, sample, metrics, results, and limitations.
+- [Statistical modeling competition paper](statistical-modeling-competition-paper-zh-CN.pdf) - original Chinese-language submission; the root [English README](../README.md) provides a detailed summary of the design, sample, metrics, results, and limitations.
