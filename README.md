@@ -54,10 +54,11 @@ The model's **PR-AUC of 0.187 was approximately 3.1 times the 0.061 prevalence b
 - [DataFest presentation](reports/datafest-team07v-slides.pdf)
 - [DataFest Best Insight Award certificate](reports/datafest-best-insight-award-certificate.pdf)
 - [Beijing Division Second Prize certificate - official Chinese original](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
-- [Statistical modeling competition paper - Chinese-language submission](reports/statistical-modeling-competition-paper-zh-CN.pdf)
+- [Statistical modeling competition paper - English translation for international review](reports/statistical-modeling-competition-paper-en.pdf)
+- [Statistical modeling competition paper - official Chinese submission](reports/statistical-modeling-competition-paper-zh-CN.pdf)
 - [Competition data overview and schema](data/README.md)
 
-The statistical modeling paper is the original Chinese-language competition submission. The English sections in this README summarize its study design, sample, evaluation measures, principal results, and limitations.
+The English paper is a complete translation prepared for international review. It preserves the study design, quantitative results, limitations, references, and original team attribution; it is not a separate submission. The Chinese PDF remains the official competition paper.
 
 The repository provides the submitted reports, presentation, award evidence, metric definitions, aggregate results, and a structured overview of the seven-table competition dataset.
 
