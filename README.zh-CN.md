@@ -2,7 +2,7 @@
 
 # 慢病诊疗路径建模与急性事件预测
 
-[在 GitHub 阅读英文论文](reports/READ-ONLINE.md) · [英文 PDF](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest 英文报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
+[统计建模竞赛论文中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [英文译本](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [DataFest 英文报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
 
 该团队项目在同一份脱敏纵向医疗数据上分两阶段推进。第一阶段识别“长期中断随访后急性回诊”的高风险路径；第二阶段把这一洞察转化为具有明确时间窗口的急诊或住院事件预测任务。
 

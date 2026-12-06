@@ -1,7 +1,5 @@
 # Evidence and Submitted Materials
 
-[Read the full English statistical modeling paper on GitHub](READ-ONLINE.md)
-
 ## Award records
 
 - [Spring 2026 Data Fest Best Insight Award certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf) - an English-language certificate issued to Haonan Li by the University of Arizona Department of Mathematics.

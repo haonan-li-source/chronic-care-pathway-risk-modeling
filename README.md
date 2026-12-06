@@ -2,7 +2,7 @@
 
 # Chronic Care Pathway Modeling and Acute-Event Prediction
 
-[Read the statistical modeling paper on GitHub](reports/READ-ONLINE.md) · [English PDF](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest paper](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
+[Statistical modeling paper (English)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest paper](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
 
 This team project developed in two stages on the same de-identified longitudinal healthcare dataset. The first stage identified a small patient group whose long gaps in care were followed by acute returns. The second stage translated that insight into a time-defined prediction task for unplanned emergency or inpatient events.
 
