@@ -2,6 +2,8 @@
 
 # 慢病诊疗路径建模与急性事件预测
 
+[统计建模竞赛论文中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [英文译本](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [DataFest 英文报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
+
 该团队项目在同一份脱敏纵向医疗数据上分两阶段推进。第一阶段识别“长期中断随访后急性回诊”的高风险路径；第二阶段把这一洞察转化为具有明确时间窗口的急诊或住院事件预测任务。
 
 ## 项目荣誉
@@ -48,12 +50,9 @@
 
 ## 项目材料
 
-- [DataFest 一页报告](reports/datafest-team07v-paper.pdf)
 - [DataFest 演示](reports/datafest-team07v-slides.pdf)
 - [DataFest Best Insight Award 英文获奖证书](reports/datafest-best-insight-award-certificate.pdf)
 - [北京赛区本科生组二等奖证书（官方中文原件）](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
-- [在线阅读统计建模大赛论文英文译本（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf)
-- [在线阅读统计建模大赛论文官方中文提交稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf)
 - [竞赛数据概述与表结构](data/README.md)
 
 仓库提供参赛论文、演示文稿、获奖证明、指标定义、汇总结果，以及七张竞赛数据表的结构化概述。

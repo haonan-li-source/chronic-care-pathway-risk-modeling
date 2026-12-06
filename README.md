@@ -2,6 +2,8 @@
 
 # Chronic Care Pathway Modeling and Acute-Event Prediction
 
+[Statistical modeling paper (English)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest paper](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
+
 This team project developed in two stages on the same de-identified longitudinal healthcare dataset. The first stage identified a small patient group whose long gaps in care were followed by acute returns. The second stage translated that insight into a time-defined prediction task for unplanned emergency or inpatient events.
 
 ## Recognition
@@ -50,12 +52,9 @@ The model's **PR-AUC of 0.187 was approximately 3.1 times the 0.061 prevalence b
 
 ## Project materials
 
-- [DataFest one-page paper](reports/datafest-team07v-paper.pdf)
 - [DataFest presentation](reports/datafest-team07v-slides.pdf)
 - [DataFest Best Insight Award certificate](reports/datafest-best-insight-award-certificate.pdf)
 - [Beijing Division Second Prize certificate - official Chinese original](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
-- [Statistical modeling competition paper - English translation (read PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf)
-- [Statistical modeling competition paper - official Chinese submission (read PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf)
 - [Competition data overview and schema](data/README.md)
 
 The English paper is a complete translation prepared for international review. It preserves the study design, quantitative results, limitations, references, and original team attribution; it is not a separate submission. The Chinese PDF remains the official competition paper.
