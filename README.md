@@ -10,8 +10,8 @@ This team project developed in two stages on the same de-identified longitudinal
 
 | Competition | Recognition | Evidence |
 |---|---|---|
-| Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | [Award certificate](reports/datafest-best-insight-award-certificate.pdf) |
-| 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | [Official certificate issued in Chinese](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf) |
+| Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | [Award certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf) |
+| 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | [Official certificate issued in Chinese](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf) |
 
 The Beijing Division certificate is provided in its official Chinese form. For international review, the English table above identifies the competition, year, and award level. The submitted papers and certificates retain the official team attribution.
 
@@ -52,9 +52,9 @@ The model's **PR-AUC of 0.187 was approximately 3.1 times the 0.061 prevalence b
 
 ## Project materials
 
-- [DataFest presentation](reports/datafest-team07v-slides.pdf)
-- [DataFest Best Insight Award certificate](reports/datafest-best-insight-award-certificate.pdf)
-- [Beijing Division Second Prize certificate - official Chinese original](reports/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
+- [DataFest presentation](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-slides.pdf)
+- [DataFest Best Insight Award certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf)
+- [Beijing Division Second Prize certificate - official Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
 - [Competition data overview and schema](data/README.md)
 
 The English paper is a complete translation prepared for international review. It preserves the study design, quantitative results, limitations, references, and original team attribution; it is not a separate submission. The Chinese PDF remains the official competition paper.
