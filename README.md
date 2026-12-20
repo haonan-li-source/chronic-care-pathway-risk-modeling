@@ -2,7 +2,7 @@
 
 # Chronic Care Pathway Modeling and Acute-Event Prediction
 
-[Statistical modeling paper (English)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest paper](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
+[Chronic Care Risk Modeling Competition Paper (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-en.pdf) · [Chronic Care Risk Modeling Competition Paper (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-competition-paper-zh-CN.pdf) · [DataFest Chronic Care Pathways Paper (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-paper.pdf)
 
 This team project developed in two stages on the same de-identified longitudinal healthcare dataset. The first stage identified a small patient group whose long gaps in care were followed by acute returns. The second stage translated that insight into a time-defined prediction task for unplanned emergency or inpatient events.
 
@@ -10,8 +10,8 @@ This team project developed in two stages on the same de-identified longitudinal
 
 | Competition | Recognition | Evidence |
 |---|---|---|
-| Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | [Award certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf) |
-| 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | [Official certificate issued in Chinese](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf) |
+| Spring 2026 ASA DataFest, University of Arizona | **Best Insight Award** | [DataFest Best Insight Award Certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf) |
+| 2026 (12th) National College Student Statistical Modeling Competition | **Beijing Division Second Prize - Undergraduate Category** | [Statistical Modeling Competition Beijing Second Prize Certificate (Chinese original)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf) |
 
 The Beijing Division certificate is provided in its official Chinese form. For international review, the English table above identifies the competition, year, and award level. The submitted papers and certificates retain the official team attribution.
 
@@ -52,9 +52,9 @@ The model's **PR-AUC of 0.187 was approximately 3.1 times the 0.061 prevalence b
 
 ## Project materials
 
-- [DataFest presentation](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-slides.pdf)
-- [DataFest Best Insight Award certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf)
-- [Beijing Division Second Prize certificate - official Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
+- [DataFest Chronic Care Pathways Presentation (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-team07v-slides.pdf)
+- [DataFest Best Insight Award Certificate](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/datafest-best-insight-award-certificate.pdf)
+- [Statistical Modeling Competition Beijing Second Prize Certificate (Chinese original)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/statistical-modeling-beijing-second-prize-certificate-zh-CN.pdf)
 - [Competition data overview and schema](data/README.md)
 
 The English paper is a complete translation prepared for international review. It preserves the study design, quantitative results, limitations, references, and original team attribution; it is not a separate submission. The Chinese PDF remains the official competition paper.
